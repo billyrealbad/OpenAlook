@@ -1,0 +1,268 @@
+# OpenAlook AdBlock Hosts
+# Date: 2024-12-08
+# Source: Based on Steven Black hosts
+# This is a basic built-in hosts file. The app will download full hosts from Steven Black.
+
+# =====================================
+# Google Ads
+# =====================================
+0.0.0.0 pagead2.googlesyndication.com
+0.0.0.0 googleadservices.com
+0.0.0.0 www.googleadservices.com
+0.0.0.0 adservice.google.com
+0.0.0.0 googleads.g.doubleclick.net
+0.0.0.0 googlesyndication.com
+0.0.0.0 tpc.googlesyndication.com
+0.0.0.0 doubleclick.net
+0.0.0.0 ad.doubleclick.net
+0.0.0.0 static.doubleclick.net
+0.0.0.0 m.doubleclick.net
+0.0.0.0 mediavisor.doubleclick.net
+0.0.0.0 pubads.g.doubleclick.net
+0.0.0.0 securepubads.g.doubleclick.net
+0.0.0.0 www.googletagmanager.com
+0.0.0.0 adwords.google.com
+0.0.0.0 partner.googleadservices.com
+
+# =====================================
+# Google Analytics & Tracking
+# =====================================
+0.0.0.0 google-analytics.com
+0.0.0.0 www.google-analytics.com
+0.0.0.0 ssl.google-analytics.com
+0.0.0.0 googletagmanager.com
+0.0.0.0 googletagservices.com
+0.0.0.0 www.googletagservices.com
+0.0.0.0 pagead-googlehosted.l.google.com
+
+# =====================================
+# Facebook Ads & Tracking
+# =====================================
+0.0.0.0 pixel.facebook.com
+0.0.0.0 an.facebook.com
+0.0.0.0 connect.facebook.net
+0.0.0.0 ads.facebook.com
+0.0.0.0 www.facebook.com/tr
+0.0.0.0 graph.facebook.com
+0.0.0.0 pixel.instagram.com
+
+# =====================================
+# Twitter
+# =====================================
+0.0.0.0 analytics.twitter.com
+0.0.0.0 ads-twitter.com
+0.0.0.0 static.ads-twitter.com
+0.0.0.0 ads.twitter.com
+
+# =====================================
+# TikTok
+# =====================================
+0.0.0.0 ads.tiktok.com
+0.0.0.0 analytics.tiktok.com
+0.0.0.0 ads-api.tiktok.com
+
+# =====================================
+# 百度广告 (Baidu Ads)
+# =====================================
+0.0.0.0 pos.baidu.com
+0.0.0.0 cpro.baidu.com
+0.0.0.0 eclick.baidu.com
+0.0.0.0 hm.baidu.com
+0.0.0.0 hmcdn.baidu.com
+0.0.0.0 ubmcmm.baidustatic.com
+0.0.0.0 union.baidu.com
+0.0.0.0 cb.baidu.com
+0.0.0.0 cbjs.baidu.com
+0.0.0.0 entry.baidu.com
+0.0.0.0 mobads.baidu.com
+0.0.0.0 mobads-logs.baidu.com
+0.0.0.0 baidutv.baidu.com
+0.0.0.0 als.baidu.com
+0.0.0.0 eiv.baidu.com
+0.0.0.0 drmcmm.baidu.com
+0.0.0.0 duclick.baidu.com
+0.0.0.0 rj.baidu.com
+0.0.0.0 baidux.baidu.com
+
+# =====================================
+# 阿里广告 (Alibaba Ads)
+# =====================================
+0.0.0.0 adsame.com
+0.0.0.0 tanx.com
+0.0.0.0 atanx.alicdn.com
+0.0.0.0 mmstat.com
+0.0.0.0 adashx.ut.taobao.com
+0.0.0.0 simba.taobao.com
+0.0.0.0 ald.taobao.com
+0.0.0.0 re.taobao.com
+0.0.0.0 click.mz.simba.taobao.com
+0.0.0.0 acm.alicdn.com
+0.0.0.0 cm.l.alikunlun.com
+0.0.0.0 acs.m.taobao.com
+0.0.0.0 gma.alicdn.com
+
+# =====================================
+# 腾讯广告 (Tencent Ads)
+# =====================================
+0.0.0.0 adsclick.qq.com
+0.0.0.0 adsmind.gdtimg.com
+0.0.0.0 pgdt.gtimg.cn
+0.0.0.0 l.qq.com
+0.0.0.0 gdt.qq.com
+0.0.0.0 mi.gdt.qq.com
+0.0.0.0 beacon.qq.com
+0.0.0.0 pinghot.qq.com
+0.0.0.0 e.qq.com
+0.0.0.0 adping.qq.com
+0.0.0.0 adsdat.qq.com
+0.0.0.0 adsv.qq.com
+0.0.0.0 adsc.qq.com
+0.0.0.0 report.qq.com
+0.0.0.0 monitoring.qq.com
+
+# =====================================
+# CNZZ统计
+# =====================================
+0.0.0.0 c.cnzz.com
+0.0.0.0 w.cnzz.com
+0.0.0.0 s.cnzz.com
+0.0.0.0 z.cnzz.com
+0.0.0.0 cnzzlink.com
+
+# =====================================
+# 新浪广告 (Sina Ads)
+# =====================================
+0.0.0.0 beacon.sina.com.cn
+0.0.0.0 sax.sina.com.cn
+0.0.0.0 ads.sina.com
+0.0.0.0 ads.sina.com.cn
+0.0.0.0 saxn.sina.com.cn
+0.0.0.0 dcads.sina.com.cn
+
+# =====================================
+# 网易广告 (NetEase Ads)
+# =====================================
+0.0.0.0 analytics.163.com
+0.0.0.0 ad.api.163.com
+0.0.0.0 adbanner.163.com
+0.0.0.0 adgeo.163.com
+0.0.0.0 adsshow.163.com
+
+# =====================================
+# 搜狗广告 (Sogou Ads)
+# =====================================
+0.0.0.0 theta.sogou.com
+0.0.0.0 wan.sogou.com
+0.0.0.0 pv.sogou.com
+0.0.0.0 brand.sogou.com
+
+# =====================================
+# 360广告
+# =====================================
+0.0.0.0 stat.360.cn
+0.0.0.0 e.360.cn
+0.0.0.0 f.360.cn
+0.0.0.0 s.360.cn
+
+# =====================================
+# 京东广告 (JD Ads)
+# =====================================
+0.0.0.0 stat.jd.com
+0.0.0.0 gias.jd.com
+
+# =====================================
+# 字节跳动广告 (ByteDance Ads)
+# =====================================
+0.0.0.0 ad.oceanengine.com
+0.0.0.0 ad.toutiao.com
+0.0.0.0 analytics.snssdk.com
+0.0.0.0 api-access.pangolin-sdk-toutiao.com
+0.0.0.0 log.snssdk.com
+0.0.0.0 pangolin.snssdk.com
+0.0.0.0 partner.toutiao.com
+0.0.0.0 pangolin-sdk-toutiao.com
+
+# =====================================
+# 其他常见广告
+# =====================================
+0.0.0.0 admaster.com.cn
+0.0.0.0 miaozhen.com
+0.0.0.0 51.la
+0.0.0.0 51yes.com
+0.0.0.0 irs01.com
+0.0.0.0 irs01.net
+0.0.0.0 jiathis.com
+0.0.0.0 bshare.cn
+0.0.0.0 allyes.cn
+0.0.0.0 allyes.com
+0.0.0.0 mediav.com
+0.0.0.0 ipinyou.com
+0.0.0.0 youmi.net
+
+# =====================================
+# Amazon Ads
+# =====================================
+0.0.0.0 amazon-adsystem.com
+0.0.0.0 aax.amazon-adsystem.com
+0.0.0.0 aax-us-east.amazon-adsystem.com
+
+# =====================================
+# Microsoft Ads
+# =====================================
+0.0.0.0 ads.microsoft.com
+0.0.0.0 adnxs.com
+0.0.0.0 adnexus.com
+0.0.0.0 adsymptotic.com
+
+# =====================================
+# Yahoo Ads
+# =====================================
+0.0.0.0 ads.yahoo.com
+0.0.0.0 analytics.yahoo.com
+0.0.0.0 advertising.yahoo.com
+
+# =====================================
+# Other Ad Networks
+# =====================================
+0.0.0.0 adtech.de
+0.0.0.0 serving-sys.com
+0.0.0.0 advertising.com
+0.0.0.0 2mdn.net
+0.0.0.0 admob.com
+0.0.0.0 googlemobileads.com
+0.0.0.0 adsrvr.org
+0.0.0.0 taboola.com
+0.0.0.0 outbrain.com
+0.0.0.0 criteo.com
+0.0.0.0 criteo.net
+0.0.0.0 moatads.com
+0.0.0.0 scorecardresearch.com
+0.0.0.0 quantserve.com
+0.0.0.0 chartbeat.com
+0.0.0.0 optimizely.com
+0.0.0.0 hotjar.com
+0.0.0.0 fullstory.com
+0.0.0.0 mouseflow.com
+0.0.0.0 crazyegg.com
+0.0.0.0 clicktale.net
+0.0.0.0 newrelic.com
+0.0.0.0 nr-data.net
+0.0.0.0 segment.com
+0.0.0.0 segment.io
+0.0.0.0 mixpanel.com
+0.0.0.0 amplitude.com
+0.0.0.0 appsflyer.com
+0.0.0.0 adjust.com
+0.0.0.0 branch.io
+0.0.0.0 kochava.com
+0.0.0.0 singular.net
+0.0.0.0 smartadserver.com
+0.0.0.0 rubiconproject.com
+0.0.0.0 pubmatic.com
+0.0.0.0 openx.net
+0.0.0.0 indexww.com
+0.0.0.0 casalemedia.com
+0.0.0.0 contextweb.com
+0.0.0.0 advertising.com
+0.0.0.0 yieldmanager.com
+
